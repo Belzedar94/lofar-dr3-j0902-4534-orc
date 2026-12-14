@@ -1,0 +1,152 @@
+[
+  {
+    "source_name": "ILTJ083733.39+491406.9",
+    "ra": 129.38913,
+    "dec": 49.23527,
+    "total_flux_mJy": 52.79,
+    "peak_flux_mJy": 1.914,
+    "majax_as": 59.9,
+    "minax_as": 18.3,
+    "file": "original_observations/null_controls_ext_doubles/ILTJ083733.39+491406.9_dr3_hi6.fits"
+  },
+  {
+    "source_name": "ILTJ085533.12+482949.2",
+    "ra": 133.88801,
+    "dec": 48.49701,
+    "total_flux_mJy": 29.17,
+    "peak_flux_mJy": 0.253,
+    "majax_as": 60.2,
+    "minax_as": 29.3,
+    "file": "original_observations/null_controls_ext_doubles/ILTJ085533.12+482949.2_dr3_hi6.fits"
+  },
+  {
+    "source_name": "ILTJ083535.37+475513.1",
+    "ra": 128.89737,
+    "dec": 47.92032,
+    "total_flux_mJy": 51.01,
+    "peak_flux_mJy": 0.57,
+    "majax_as": 85.9,
+    "minax_as": 18.9,
+    "file": "original_observations/null_controls_ext_doubles/ILTJ083535.37+475513.1_dr3_hi6.fits"
+  },
+  {
+    "source_name": "ILTJ083512.86+471711.6",
+    "ra": 128.80359,
+    "dec": 47.28658,
+    "total_flux_mJy": 37.38,
+    "peak_flux_mJy": 1.251,
+    "majax_as": 70.4,
+    "minax_as": 20.5,
+    "file": "original_observations/null_controls_ext_doubles/ILTJ083512.86+471711.6_dr3_hi6.fits"
+  },
+  {
+    "source_name": "ILTJ084524.95+455741.8",
+    "ra": 131.35395,
+    "dec": 45.96162,
+    "total_flux_mJy": 35.07,
+    "peak_flux_mJy": 0.35,
+    "majax_as": 78.5,
+    "minax_as": 25.7,
+    "file": "original_observations/null_controls_ext_doubles/ILTJ084524.95+455741.8_dr3_hi6.fits"
+  },
+  {
+    "source_name": "ILTJ085435.14+461126.7",
+    "ra": 133.64641,
+    "dec": 46.19076,
+    "total_flux_mJy": 67.81,
+    "peak_flux_mJy": 2.305,
+    "majax_as": 53.0,
+    "minax_as": 40.7,
+    "file": "original_observations/null_controls_ext_doubles/ILTJ085435.14+461126.7_dr3_hi6.fits"
+  },
+  {
+    "source_name": "ILTJ090408.07+455540.2",
+    "ra": 136.03363,
+    "dec": 45.92783,
+    "total_flux_mJy": 25.04,
+    "peak_flux_mJy": 0.469,
+    "majax_as": 48.1,
+    "minax_as": 19.1,
+    "file": "original_observations/null_controls_ext_doubles/ILTJ090408.07+455540.2_dr3_hi6.fits"
+  },
+  {
+    "source_name": "ILTJ090529.46+443642.6",
+    "ra": 136.37274,
+    "dec": 44.61186,
+    "total_flux_mJy": 61.26,
+    "peak_flux_mJy": 1.222,
+    "majax_as": 44.7,
+    "minax_as": 27.3,
+    "file": "original_observations/null_controls_ext_doubles/ILTJ090529.46+443642.6_dr3_hi6.fits"
+  },
+  {
+    "source_name": "ILTJ085855.41+435413.1",
+    "ra": 134.73086,
+    "dec": 43.90365,
+    "total_flux_mJy": 15.2,
+    "peak_flux_mJy": 0.258,
+    "majax_as": 56.4,
+    "minax_as": 18.2,
+    "file": "original_observations/null_controls_ext_doubles/ILTJ085855.41+435413.1_dr3_hi6.fits"
+  },
+  {
+    "source_name": "ILTJ083937.44+444655.8",
+    "ra": 129.90598,
+    "dec": 44.78217,
+    "total_flux_mJy": 72.61,
+    "peak_flux_mJy": 1.707,
+    "majax_as": 89.2,
+    "minax_as": 20.6,
+    "file": "original_observations/null_controls_ext_doubles/ILTJ083937.44+444655.8_dr3_hi6.fits"
+  },
+  {
+    "source_name": "ILTJ083736.24+442649.5",
+    "ra": 129.40102,
+    "dec": 44.44709,
+    "total_flux_mJy": 49.95,
+    "peak_flux_mJy": 0.357,
+    "majax_as": 88.2,
+    "minax_as": 27.9,
+    "file": "original_observations/null_controls_ext_doubles/ILTJ083736.24+442649.5_dr3_hi6.fits"
+  },
+  {
+    "source_name": "ILTJ085157.51+424235.4",
+    "ra": 132.98962,
+    "dec": 42.70984,
+    "total_flux_mJy": 133.63,
+    "peak_flux_mJy": 2.48,
+    "majax_as": 48.2,
+    "minax_as": 27.8,
+    "file": "original_observations/null_controls_ext_doubles/ILTJ085157.51+424235.4_dr3_hi6.fits"
+  },
+  {
+    "source_name": "ILTJ083917.13+422553.0",
+    "ra": 129.82137,
+    "dec": 42.4314,
+    "total_flux_mJy": 52.44,
+    "peak_flux_mJy": 0.566,
+    "majax_as": 69.2,
+    "minax_as": 29.5,
+    "file": "original_observations/null_controls_ext_doubles/ILTJ083917.13+422553.0_dr3_hi6.fits"
+  },
+  {
+    "source_name": "ILTJ083558.15+414312.9",
+    "ra": 128.99229,
+    "dec": 41.72026,
+    "total_flux_mJy": 22.62,
+    "peak_flux_mJy": 1.224,
+    "majax_as": 66.3,
+    "minax_as": 18.3,
+    "file": "original_observations/null_controls_ext_doubles/ILTJ083558.15+414312.9_dr3_hi6.fits"
+  },
+  {
+    "source_name": "ILTJ092927.95+462455.1",
+    "ra": 142.36645,
+    "dec": 46.4153,
+    "total_flux_mJy": 36.3,
+    "peak_flux_mJy": 1.15,
+    "majax_as": 67.8,
+    "minax_as": 24.2,
+    "file": "original_observations/null_controls_ext_doubles/ILTJ092927.95+462455.1_dr3_hi6.fits"
+  }
+]

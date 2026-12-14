@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset or verification code, please cite it as below."
+title: "J0902+4534: A Novel 368 x 277 kpc Thin-Shell Hollow Odd Radio Circle in the z = 0.3952 Galaxy Group WH24 J090207.4+453344 (LOFAR LoTSS DR3 + DR2)"
+authors:
+  - family-names: "Jiménez Alba"
+    given-names: "David"
+    alias: "@noemascope"
+version: "1.0.0"
+date-released: "2026-12-14"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/Belzedar94/lofar-dr3-j0902-4534-orc"
+keywords:
+  - "Odd Radio Circle"
+  - "ORC"
+  - "J0902+4534"
+  - "LOFAR"
+  - "LoTSS DR3"
+  - "Synchrotron"
+  - "WH24 J090207.4+453344"

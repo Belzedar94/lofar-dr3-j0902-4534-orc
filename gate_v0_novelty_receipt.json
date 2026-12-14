@@ -1,0 +1,87 @@
+{
+  "target_name": "J0902+4534",
+  "fitted_center_ra_deg": 135.52388,
+  "fitted_center_dec_deg": 45.56835,
+  "pybdsf_dr3_rim_fragments": [
+    {
+      "name": "ILTJ090205.30+453439.3",
+      "s_code": "S",
+      "S_mJy": 4.69,
+      "pk_mJy": 0.247,
+      "ip": 19.0,
+      "maj_as": 36.0
+    },
+    {
+      "name": "ILTJ090207.99+453422.4",
+      "s_code": "M",
+      "S_mJy": 8.19,
+      "pk_mJy": 0.415,
+      "ip": 19.7,
+      "maj_as": 18.9
+    },
+    {
+      "name": "ILTJ090204.56+453343.1",
+      "s_code": "M",
+      "S_mJy": 12.17,
+      "pk_mJy": 0.249,
+      "ip": 48.9,
+      "maj_as": 50.2
+    }
+  ],
+  "optical_environment": {
+    "central_galaxy": {
+      "name": "SDSS J090205.91+453410.2",
+      "sep_from_center_as": 4.5,
+      "ra": 135.52463,
+      "dec": 45.56949,
+      "r_mag": 22.06,
+      "g_r": 1.1,
+      "z_phot": 0.468
+    },
+    "host_group_catalog": {
+      "name": "WH24 J090207.4+453344 / GMBCG J135.53074+45.56235",
+      "bcg_name": "SDSS J090207.37+453344.4",
+      "bcg_ra": 135.53075,
+      "bcg_dec": 45.56237,
+      "bcg_sep_as": 27.6,
+      "bcg_z_spec": 0.3952,
+      "bcg_r_mag": 18.65,
+      "bcg_logMs": 11.62,
+      "bcg_radio_core": "radio-quiet (sits inside SE gap)"
+    },
+    "rosat_2rxs_5am": "0 X-ray sources (no luminous X-ray cluster)"
+  },
+  "gate_v0_novelty_cfa_verified": {
+    "DeGasperin+2026_LoTSS_DR3_ORCs": "0 hits (nearest exclusion 153.94 arcmin; missed due to PyBDSF rim fragmentation)",
+    "Norris_Koribalski_Gupta_ORCs": "0 hits",
+    "Stuardi+2026_Botteon+2022_Clusters": "0 hits (nearest 153.94 arcmin)",
+    "CfA_SIMBAD_3arcmin": "0 radio sources / 0 ORCs (only optical BCG SDSS J090207.37+453344.4 at 32.9\" and DES galaxies)",
+    "CfA_VizieR_Hardcastle23_DR2": "Fragmented SW arc ILTJ090203.19+453356.8 (8.69 mJy) had NO optical ID, NO redshift, and NO ring/ORC recognition",
+    "CfA_VizieR_Shimwell22_DR2": "Fragmented into 5 tiny pieces (0.8-6.2 mJy) with NO ring recognition",
+    "CfA_VizieR_WH24": "Optical group J090207.4+453344 (z_spec=0.3952) disclosed transparently above; ZERO published diffuse radio emission",
+    "macrogrants_skydex": "0 hits ('0902+4534', 'J090205', 'J0902+45')",
+    "arXiv_and_OpenAlex_and_Web": "0 hits"
+  },
+  "independent_pointings_metadata": [
+    {
+      "pointing_id": "P137+47",
+      "obsid": 664734,
+      "mjd_obs": 58351.0
+    },
+    {
+      "pointing_id": "P134+44",
+      "obsid": 690046,
+      "mjd_obs": 58459.0
+    },
+    {
+      "pointing_id": "P138+45",
+      "obsid": "664454/693751",
+      "mjd_obs": 58515.0
+    },
+    {
+      "pointing_id": "P133+47",
+      "obsid": 694259,
+      "mjd_obs": 58518.0
+    }
+  ]
+}

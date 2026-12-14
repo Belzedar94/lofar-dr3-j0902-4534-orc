@@ -1,0 +1,290 @@
+{
+  "verdict": "ALL_OFFLINE_P2_GATES_PASS",
+  "manifest": {
+    "files_verified": 28,
+    "failed": [],
+    "pass": true
+  },
+  "physical_scale_z03952": {
+    "kpc_per_arcsec": 5.333,
+    "D_maj_kpc": 368.1,
+    "D_min_kpc": 276.9
+  },
+  "fluxes_and_sed": {
+    "lotss_dr3_144_mJy": 19.02,
+    "lotss_dr2_144_mJy": 19.34,
+    "first_1400_max_snr": 3.15,
+    "nvss_1400_max_snr": 2.25,
+    "nvss_1400_3s_ul_mJy": 1.98,
+    "alpha_144_1400_ul": -0.99
+  },
+  "models_dr3": {
+    "n_ind": 325.1,
+    "rms_uJy": 64.1,
+    "b_null": 1150.01,
+    "b_er": 484.18,
+    "b_h": 723.75,
+    "b_f2": 501.16,
+    "dBIC_vs_null": 665.83,
+    "dBIC_vs_halo": 239.57,
+    "dBIC_vs_fr2ell": 16.98,
+    "dBIC_vs_best_alt": 16.98,
+    "er_params": {
+      "x0": 0.03,
+      "y0": -0.02,
+      "a_as": 34.51,
+      "b_as": 25.96,
+      "pa_rad": 1.75,
+      "sig_over_R": 0.27,
+      "A_snr": 3.27
+    }
+  },
+  "models_dr2_independent": {
+    "n_ind": 325.7,
+    "rms_uJy": 65.6,
+    "b_null": 1114.9,
+    "b_er": 482.01,
+    "b_h": 713.55,
+    "b_f2": 493.53,
+    "dBIC_vs_null": 632.88,
+    "dBIC_vs_halo": 231.54,
+    "dBIC_vs_fr2ell": 11.51,
+    "dBIC_vs_best_alt": 11.51,
+    "er_params": {
+      "x0": 0.14,
+      "y0": -0.2,
+      "a_as": 34.58,
+      "b_as": 26.15,
+      "pa_rad": 1.75,
+      "sig_over_R": 0.27,
+      "A_snr": 3.19
+    }
+  },
+  "hollowness_and_azimuth": {
+    "interior_rho_lt_05_snr": 0.38,
+    "cov_ge_1p5s_deg": 300,
+    "sectors_24_15deg": [
+      2.19,
+      2.53,
+      2.85,
+      4.79,
+      3.61,
+      2.06,
+      0.75,
+      0.47,
+      1.59,
+      3.12,
+      3.66,
+      4.59,
+      3.3,
+      3.34,
+      3.95,
+      2.85,
+      4.1,
+      3.09,
+      1.48,
+      1.02,
+      1.55,
+      3.05,
+      3.34,
+      3.16
+    ],
+    "cardinals_pm20deg": {
+      "r_mid_as": [
+        3,
+        9,
+        15,
+        21,
+        27,
+        33,
+        39,
+        45
+      ],
+      "W": [
+        -0.78,
+        -0.21,
+        0.97,
+        2.51,
+        3.37,
+        3.06,
+        1.56,
+        0.85
+      ],
+      "N": [
+        -1.05,
+        0.28,
+        0.73,
+        1.29,
+        2.9,
+        3.05,
+        2.98,
+        1.39
+      ],
+      "E": [
+        0.48,
+        1.28,
+        1.42,
+        2.45,
+        2.15,
+        1.55,
+        0.89,
+        -0.3
+      ],
+      "S": [
+        0.9,
+        0.97,
+        0.36,
+        1.25,
+        3.05,
+        4.81,
+        3.7,
+        2.07
+      ]
+    }
+  },
+  "independent_pointings": {
+    "per_night": {
+      "P134+44": {
+        "rms_uJy": 162.9,
+        "ring_mean_snr": 4.97,
+        "center_mean_snr": 0.76
+      },
+      "P138+45": {
+        "rms_uJy": 231.0,
+        "ring_mean_snr": 3.41,
+        "center_mean_snr": 1.78
+      },
+      "P137+47": {
+        "rms_uJy": 237.0,
+        "ring_mean_snr": 3.08,
+        "center_mean_snr": -0.38
+      },
+      "P133+47": {
+        "rms_uJy": 650.9,
+        "ring_mean_snr": 2.15,
+        "center_mean_snr": 1.24
+      }
+    },
+    "pairwise_pearson_r_18_44as": {
+      "P134+44_vs_P138+45": 0.915,
+      "P134+44_vs_P137+47": 0.72,
+      "P137+47_vs_P138+45": 0.5976
+    }
+  },
+  "matched_model_nulls": {
+    "n_ext_doubles": 15,
+    "ext_doubles_max_dBIC": -76.75,
+    "ext_doubles_med_dBIC": -3246.85,
+    "n_sky": 15,
+    "sky_max_dBIC": -7.84,
+    "sky_med_dBIC": -39.24,
+    "false_positives_ge10": 0,
+    "ext_double_details": [
+      {
+        "source_name": "ILTJ083733.39+491406.9",
+        "S_mJy": 52.79,
+        "maj_as": 59.9,
+        "dBIC_vs_fr2ell": -3246.85,
+        "dBIC_vs_best_alt": -3246.85
+      },
+      {
+        "source_name": "ILTJ085533.12+482949.2",
+        "S_mJy": 29.17,
+        "maj_as": 60.2,
+        "dBIC_vs_fr2ell": -72.32,
+        "dBIC_vs_best_alt": -76.75
+      },
+      {
+        "source_name": "ILTJ083535.37+475513.1",
+        "S_mJy": 51.01,
+        "maj_as": 85.9,
+        "dBIC_vs_fr2ell": -3386.93,
+        "dBIC_vs_best_alt": -3386.93
+      },
+      {
+        "source_name": "ILTJ083512.86+471711.6",
+        "S_mJy": 37.38,
+        "maj_as": 70.4,
+        "dBIC_vs_fr2ell": -1057.85,
+        "dBIC_vs_best_alt": -1057.85
+      },
+      {
+        "source_name": "ILTJ084524.95+455741.8",
+        "S_mJy": 35.07,
+        "maj_as": 78.5,
+        "dBIC_vs_fr2ell": -20361.31,
+        "dBIC_vs_best_alt": -20361.31
+      },
+      {
+        "source_name": "ILTJ085435.14+461126.7",
+        "S_mJy": 67.81,
+        "maj_as": 53.0,
+        "dBIC_vs_fr2ell": -4384.66,
+        "dBIC_vs_best_alt": -4384.66
+      },
+      {
+        "source_name": "ILTJ090408.07+455540.2",
+        "S_mJy": 25.04,
+        "maj_as": 48.1,
+        "dBIC_vs_fr2ell": -1102.24,
+        "dBIC_vs_best_alt": -1102.24
+      },
+      {
+        "source_name": "ILTJ090529.46+443642.6",
+        "S_mJy": 61.26,
+        "maj_as": 44.7,
+        "dBIC_vs_fr2ell": -8724.82,
+        "dBIC_vs_best_alt": -8724.82
+      },
+      {
+        "source_name": "ILTJ085855.41+435413.1",
+        "S_mJy": 15.2,
+        "maj_as": 56.4,
+        "dBIC_vs_fr2ell": -130.19,
+        "dBIC_vs_best_alt": -130.19
+      },
+      {
+        "source_name": "ILTJ083937.44+444655.8",
+        "S_mJy": 72.61,
+        "maj_as": 89.2,
+        "dBIC_vs_fr2ell": -4066.22,
+        "dBIC_vs_best_alt": -4066.22
+      },
+      {
+        "source_name": "ILTJ083736.24+442649.5",
+        "S_mJy": 49.95,
+        "maj_as": 88.2,
+        "dBIC_vs_fr2ell": -628.89,
+        "dBIC_vs_best_alt": -628.89
+      },
+      {
+        "source_name": "ILTJ085157.51+424235.4",
+        "S_mJy": 133.63,
+        "maj_as": 48.2,
+        "dBIC_vs_fr2ell": -5174.92,
+        "dBIC_vs_best_alt": -5174.92
+      },
+      {
+        "source_name": "ILTJ083917.13+422553.0",
+        "S_mJy": 52.44,
+        "maj_as": 69.2,
+        "dBIC_vs_fr2ell": -39848.2,
+        "dBIC_vs_best_alt": -39848.2
+      },
+      {
+        "source_name": "ILTJ083558.15+414312.9",
+        "S_mJy": 22.62,
+        "maj_as": 66.3,
+        "dBIC_vs_fr2ell": -1941.08,
+        "dBIC_vs_best_alt": -1941.08
+      },
+      {
+        "source_name": "ILTJ092927.95+462455.1",
+        "S_mJy": 36.3,
+        "maj_as": 67.8,
+        "dBIC_vs_fr2ell": -1067.25,
+        "dBIC_vs_best_alt": -1067.25
+      }
+    ]
+  }
+}
